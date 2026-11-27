@@ -1,6 +1,10 @@
 [
   {
     "owner": "EffectiveRange",
+    "repo": "apisix-config-generator"
+  },
+  {
+    "owner": "EffectiveRange",
     "repo": "debian-package-collector"
   },
   {
